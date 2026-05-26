@@ -14,7 +14,7 @@ st.set_page_config(
 # ---------------------------------------------------
 model = pickle.load(
     open(
-        "models/decision_tree_regressor.pkl",
+        "decisiontree_regression/models/decision_tree_regressor.pkl",
         "rb"
     )
 )
@@ -24,7 +24,7 @@ model = pickle.load(
 # ---------------------------------------------------
 scaler = pickle.load(
     open(
-        "models/scaler.pkl",
+        "decisiontree_regression/models/scaler.pkl",
         "rb"
     )
 )
@@ -120,3 +120,10 @@ if st.button("Predict Charges"):
     st.success(
         f"Predicted Insurance Charges = ${prediction[0]:.2f}"
     )
+
+# ---------------------------------------------------
+# FOOTER
+# ---------------------------------------------------
+st.write("------------------------------------")
+
+st.write("Decision Tree Regressor Project")
